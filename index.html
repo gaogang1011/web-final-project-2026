@@ -30,20 +30,296 @@
 
   <main>
     <section class="hero">
-      <div class="scene">
-        <img class="scene-bg" src="images/hero.jpg" alt="새벽 호숫가, 텐트 옆 의자에 앉아 낚싯대를 든 사람">
-      </div>
-
       <div class="hero-text">
-        <h1 class="split">던지면, 보인다</h1>
-        <p class="hero-desc">처음 낚싯대를 잡는 사람에게 필요한 장비만 골랐습니다. 루어를 따라 물속으로 내려가면 장비가 하나씩 걸려 올라옵니다.</p>
+        <h1>던지면, 보인다</h1>
+        <p class="hero-desc">처음 낚싯대를 잡는 사람에게 필요한 장비만 골랐습니다. 루어를 따라 물속으로 내려가면 장비가 하나씩 보입니다.</p>
         <a class="hero-btn" href="#category">장비 바로 보기</a>
       </div>
-
-      <p class="scroll-cue" aria-hidden="true">스크롤해서 던지기</p>
-
+      <p class="scroll-cue">아래로 내려가기</p>
     </section>
 
+    <div class="sea">
+      <div class="line-track" aria-hidden="true">
+        <div class="sinker">
+          <img src="images/lure-down.png" alt="">
+        </div>
+      </div>
+
+      <section class="zone category" id="category">
+        <div class="inner zone-head">
+          <div>
+            <p class="depth">수심 3m</p>
+            <h2>처음 필요한 네 가지</h2>
+          </div>
+          <p>낚시와 캠핑, 그리고 잡은 고기를 요리하는 데까지 필요한 장비를 네 갈래로 나눴습니다.</p>
+        </div>
+        <ul class="species-list">
+          <li class="species">
+            <span class="species-word" aria-hidden="true">ROD &amp; REEL</span>
+            <div class="inner species-inner">
+              <div class="species-text">
+                <span class="species-no">01 / 04</span>
+                <h3>낚싯대 · 릴</h3>
+                <p>처음 손에 쥐기 좋은 가벼운 스피닝 세트</p>
+                <span class="code">CC-100</span>
+              </div>
+              <figure class="species-figure">
+                <img src="images/rod.jpg" alt="코르크 손잡이 스피닝 낚싯대와 릴">
+              </figure>
+            </div>
+          </li>
+          <li class="species reverse">
+            <span class="species-word" aria-hidden="true">LURE &amp; RIG</span>
+            <div class="inner species-inner">
+              <div class="species-text">
+                <span class="species-no">02 / 04</span>
+                <h3>루어 · 채비</h3>
+                <p>물색과 수심에 맞춰 고르는 미노우와 채비</p>
+                <span class="code">CC-200</span>
+              </div>
+              <figure class="species-figure">
+                <img src="images/lures.jpg" alt="색이 다른 미노우 루어 세 개">
+              </figure>
+            </div>
+          </li>
+          <li class="species">
+            <span class="species-word" aria-hidden="true">TENT &amp; CAMP</span>
+            <div class="inner species-inner">
+              <div class="species-text">
+                <span class="species-no">03 / 04</span>
+                <h3>텐트 · 캠핑</h3>
+                <p>물가 바로 옆에 치는 2인용 텐트와 랜턴</p>
+                <span class="code">CC-300</span>
+              </div>
+              <figure class="species-figure">
+                <img src="images/tent.jpg" alt="올리브색 2인용 돔 텐트">
+              </figure>
+            </div>
+          </li>
+          <li class="species reverse">
+            <span class="species-word" aria-hidden="true">CLEAN &amp; COOK</span>
+            <div class="inner species-inner">
+              <div class="species-text">
+                <span class="species-no">04 / 04</span>
+                <h3>손질 · 요리</h3>
+                <p>잡은 고기를 바로 손질하고 요리할 도구</p>
+                <span class="code">CC-400</span>
+              </div>
+              <figure class="species-figure">
+                <img src="images/cookware.jpg" alt="코펠 냄비 세트와 소형 가스 버너">
+              </figure>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="zone new" id="new">
+        <div class="inner">
+          <div class="zone-head">
+            <div>
+              <p class="depth">수심 15m</p>
+              <h2>새로 들어온 장비</h2>
+            </div>
+            <p>옆으로 넘겨 보는 신상품 여섯 가지. 이름을 누르면 자세히 볼 수 있습니다.</p>
+          </div>
+          <div class="swiper new-swiper">
+            <div class="swiper-wrapper">
+              <article class="swiper-slide product item">
+                <img src="images/reel.jpg" alt="네이비 스피닝 릴">
+                <p class="spec">2500번 · 255g</p>
+                <h3><button type="button" class="detail-btn">스피닝 릴 2500</button></h3>
+                <p class="desc">입문 낚싯대 대부분에 맞는 가벼운 릴</p>
+                <div class="product-meta">
+                  <span class="code">CC-112</span>
+                  <ul class="chips">
+                    <li class="chip navy" title="네이비"></li>
+                    <li class="chip silver" title="실버"></li>
+                  </ul>
+                </div>
+                <p class="price">49,000원</p>
+              </article>
+              <article class="swiper-slide product item">
+                <img src="images/lantern.jpg" alt="올리브색 LED 캠핑 랜턴">
+                <p class="spec">높이 18cm · 300루멘</p>
+                <h3><button type="button" class="detail-btn">LED 캠핑 랜턴</button></h3>
+                <p class="desc">텐트 안과 밤낚시 자리를 함께 밝히는 랜턴</p>
+                <div class="product-meta">
+                  <span class="code">CC-305</span>
+                  <ul class="chips">
+                    <li class="chip olive" title="올리브"></li>
+                    <li class="chip black" title="블랙"></li>
+                  </ul>
+                </div>
+                <p class="price">32,000원</p>
+              </article>
+              <article class="swiper-slide product item">
+                <img src="images/knife.jpg" alt="칼집과 함께 놓인 필레 나이프">
+                <p class="spec">날 길이 18cm</p>
+                <h3><button type="button" class="detail-btn">필레 나이프 7인치</button></h3>
+                <p class="desc">얇고 잘 휘는 날로 생선 손질이 쉬운 칼</p>
+                <div class="product-meta">
+                  <span class="code">CC-410</span>
+                  <ul class="chips">
+                    <li class="chip olive" title="올리브"></li>
+                    <li class="chip black" title="블랙"></li>
+                  </ul>
+                </div>
+                <p class="price">28,000원</p>
+              </article>
+              <article class="swiper-slide product item">
+                <img src="images/board.jpg" alt="손잡이가 달린 원목 캠핑 도마">
+                <p class="spec">30 × 15cm</p>
+                <h3><button type="button" class="detail-btn">원목 캠핑 도마</button></h3>
+                <p class="desc">걸어 두고 말릴 수 있는 가죽 고리 도마</p>
+                <div class="product-meta">
+                  <span class="code">CC-420</span>
+                  <ul class="chips">
+                    <li class="chip oak" title="오크"></li>
+                  </ul>
+                </div>
+                <p class="price">24,000원</p>
+              </article>
+              <article class="swiper-slide product item">
+                <img src="images/lures.jpg" alt="색이 다른 미노우 루어 세 개">
+                <p class="spec">90mm × 3개</p>
+                <h3><button type="button" class="detail-btn">미노우 3종 세트</button></h3>
+                <p class="desc">맑은 물, 흐린 물, 저녁 물색에 하나씩</p>
+                <div class="product-meta">
+                  <span class="code">CC-205</span>
+                  <ul class="chips">
+                    <li class="chip lime" title="라임"></li>
+                    <li class="chip red" title="레드"></li>
+                    <li class="chip olive" title="올리브"></li>
+                  </ul>
+                </div>
+                <p class="price">18,000원</p>
+              </article>
+              <article class="swiper-slide product item">
+                <img src="images/rod.jpg" alt="코르크 손잡이 스피닝 낚싯대와 릴">
+                <p class="spec">1.8m · 2절</p>
+                <h3><button type="button" class="detail-btn">입문 스피닝 세트 1.8m</button></h3>
+                <p class="desc">낚싯대와 릴을 따로 고를 필요 없는 세트</p>
+                <div class="product-meta">
+                  <span class="code">CC-101</span>
+                  <ul class="chips">
+                    <li class="chip black" title="블랙"></li>
+                  </ul>
+                </div>
+                <p class="price">59,000원</p>
+              </article>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="zone best" id="best">
+        <div class="inner">
+          <div class="zone-head">
+            <div>
+              <p class="depth">수심 40m</p>
+              <h2>가장 많이 고른 장비</h2>
+            </div>
+            <p>빛이 거의 닿지 않는 곳까지 내려왔습니다. 입문자들이 가장 많이 고른 장비입니다.</p>
+          </div>
+
+          <div class="best-feature item">
+            <div class="feature-text">
+              <div class="feature-title">
+                <span class="rank">01</span>
+                <h3><button type="button" class="detail-btn">입문 미노우 110</button></h3>
+              </div>
+              <p class="desc">물에 들어가면 2~4m까지 잠기는 기본 미노우. 처음 한 개만 산다면 이것부터.</p>
+              <ul class="chips">
+                <li class="chip lime" title="라임"></li>
+                <li class="chip red" title="레드"></li>
+                <li class="chip olive" title="올리브"></li>
+                <li class="chip silver" title="실버"></li>
+              </ul>
+              <p class="price">9,800원</p>
+            </div>
+            <figure class="feature-figure">
+              <span class="dive-depth">잠행 2~4m</span>
+              <img src="images/lure.png" alt="라임색 몸통에 빨간 머리를 가진 미노우 루어">
+              <figcaption class="size"><span class="code">CC-001</span> · 110mm · 14g</figcaption>
+            </figure>
+          </div>
+
+          <ol class="best-list">
+            <li class="item">
+              <span class="rank">02</span>
+              <img src="images/rod.jpg" alt="">
+              <div class="best-name">
+                <h3><button type="button" class="detail-btn">입문 스피닝 세트 1.8m</button></h3>
+                <p class="desc">낚싯대와 릴을 따로 고를 필요 없는 세트</p>
+              </div>
+              <span class="code">CC-101</span>
+              <p class="price">59,000원</p>
+            </li>
+            <li class="item">
+              <span class="rank">03</span>
+              <img src="images/tent.jpg" alt="">
+              <div class="best-name">
+                <h3><button type="button" class="detail-btn">2인용 돔 텐트</button></h3>
+                <p class="desc">혼자서도 10분이면 치는 원터치 구조</p>
+              </div>
+              <span class="code">CC-301</span>
+              <p class="price">129,000원</p>
+            </li>
+            <li class="item">
+              <span class="rank">04</span>
+              <img src="images/cookware.jpg" alt="">
+              <div class="best-name">
+                <h3><button type="button" class="detail-btn">코펠 3종 + 버너 세트</button></h3>
+                <p class="desc">냄비 두 개와 팬, 소형 버너를 하나로</p>
+              </div>
+              <span class="code">CC-401</span>
+              <p class="price">45,000원</p>
+            </li>
+            <li class="item">
+              <span class="rank">05</span>
+              <img src="images/lures.jpg" alt="">
+              <div class="best-name">
+                <h3><button type="button" class="detail-btn">미노우 3종 세트</button></h3>
+                <p class="desc">맑은 물, 흐린 물, 저녁 물색에 하나씩</p>
+              </div>
+              <span class="code">CC-205</span>
+              <p class="price">18,000원</p>
+            </li>
+            <li class="item">
+              <span class="rank">06</span>
+              <img src="images/knife.jpg" alt="">
+              <div class="best-name">
+                <h3><button type="button" class="detail-btn">필레 나이프 7인치</button></h3>
+                <p class="desc">얇고 잘 휘는 날로 생선 손질이 쉬운 칼</p>
+              </div>
+              <span class="code">CC-410</span>
+              <p class="price">28,000원</p>
+            </li>
+            <li class="item">
+              <span class="rank">07</span>
+              <img src="images/board.jpg" alt="">
+              <div class="best-name">
+                <h3><button type="button" class="detail-btn">원목 캠핑 도마</button></h3>
+                <p class="desc">걸어 두고 말릴 수 있는 가죽 고리 도마</p>
+              </div>
+              <span class="code">CC-420</span>
+              <p class="price">24,000원</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="zone ask">
+        <div class="inner">
+          <p class="depth">수심 120m</p>
+          <h2>뭘 사야 할지 모르겠다면</h2>
+          <p class="ask-desc">가려는 장소와 인원만 알려 주세요. 처음 쓰기 좋은 장비를 골라 답장 드립니다.</p>
+          <a class="ask-btn" href="contact.html">문의하기</a>
+          <p><a class="surface-btn" href="#">수면으로 올라가기</a></p>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="footer">
@@ -51,6 +327,20 @@
     <p>가상 브랜드 · 기초웹개발론 기말 프로젝트</p>
     <p>&copy; 2026 Catch&amp;Cook. All rights reserved.</p>
   </footer>
+
+  <div class="modal">
+    <div class="modal-bg"></div>
+    <div class="modal-box">
+      <button type="button" class="close">닫기</button>
+      <img class="modal-img" src="images/lure.png" alt="">
+      <div class="modal-text">
+        <h2 class="modal-name">상품 이름</h2>
+        <p class="modal-desc">상품 설명</p>
+        <span class="code modal-code">CC-000</span>
+        <p class="price modal-price">0원</p>
+      </div>
+    </div>
+  </div>
 
 </body>
 </html>
