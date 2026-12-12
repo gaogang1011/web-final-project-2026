@@ -832,3 +832,319 @@ body {
   background-color: var(--lime);
   border-radius: 2px;
 }
+
+@media (max-width: 1439px) {
+  .header {
+    padding: 0 32px;
+  }
+
+  .inner {
+    padding: 0 64px;
+  }
+
+  .hero h1 {
+    font-size: 80px;
+  }
+
+  .zone h2 {
+    font-size: 48px;
+  }
+
+  .species h3 {
+    font-size: 40px;
+  }
+
+  .species-text {
+    width: 40%;
+  }
+
+  .product-text {
+    padding-left: 32px;
+  }
+
+  .product h3 {
+    font-size: 32px;
+  }
+
+  .feature-text {
+    padding-right: 40px;
+  }
+
+  .feature-text h3 {
+    font-size: 40px;
+  }
+
+  .feature-title .rank {
+    font-size: 32px;
+  }
+
+  .best-list li {
+    grid-template-columns: 40px 88px 1fr 100px;
+    gap: 20px;
+  }
+
+  .best-list img {
+    width: 88px;
+  }
+
+  .best-list .code {
+    display: none;
+  }
+
+  .ask h2 {
+    font-size: 56px;
+  }
+}
+
+@media (max-width: 767px) {
+  .header {
+    height: 60px;
+    padding: 0 20px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .gnb {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .gnb.open {
+    display: block;
+  }
+
+  .gnb ul {
+    display: block;
+    padding: 4px 20px 12px;
+  }
+
+  .gnb li {
+    margin-left: 0;
+  }
+
+  .gnb a {
+    display: block;
+    padding: 14px 0;
+    font-size: 16px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .header-right {
+    margin-left: auto;
+  }
+
+  .theme-btn {
+    height: 44px;
+    padding: 0 16px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero {
+    background-position: 62% center;
+  }
+
+  .hero-text {
+    top: auto;
+    bottom: 104px;
+    left: 16px;
+    right: 16px;
+    width: auto;
+    padding: 20px;
+    background-color: var(--hero-scrim);
+    border-radius: 2px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero-desc {
+    margin-top: 14px;
+    font-size: 15px;
+  }
+
+  .hero-btn {
+    margin-top: 20px;
+  }
+
+  .sea {
+    background-size: 200% auto;
+  }
+
+  .category {
+    padding-top: 120px;
+  }
+
+  .line-track {
+    left: 8px;
+    width: 28px;
+  }
+
+  .sinker::before {
+    left: 21px;
+  }
+
+  .sinker img {
+    width: 28px;
+  }
+
+  .inner {
+    padding: 0 20px 0 52px;
+  }
+
+  .zone-head {
+    display: block;
+    margin-bottom: 32px;
+  }
+
+  .zone h2 {
+    font-size: 32px;
+  }
+
+  .zone-head > p {
+    margin-top: 10px;
+    font-size: 15px;
+  }
+
+  .species {
+    padding: 64px 0;
+  }
+
+  .species-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .species-text {
+    width: auto;
+    margin-top: 24px;
+    margin-left: 0;
+  }
+
+  .species h3 {
+    font-size: 28px;
+  }
+
+  .species p {
+    font-size: 15px;
+  }
+
+  .species-figure {
+    width: 100%;
+  }
+
+  .new {
+    padding: 80px 0;
+  }
+
+  .product {
+    display: block;
+    padding: 20px;
+  }
+
+  .product img {
+    width: 100%;
+  }
+
+  .product-text {
+    width: auto;
+    margin-top: 16px;
+    padding-left: 0;
+  }
+
+  .product h3 {
+    font-size: 28px;
+  }
+
+  .product .price {
+    font-size: 24px;
+  }
+
+  .best {
+    padding-top: 80px;
+  }
+
+  .best-feature {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 64px;
+  }
+
+  .feature-text {
+    width: auto;
+    padding-right: 0;
+  }
+
+  .feature-text h3 {
+    font-size: 28px;
+  }
+
+  .feature-title .rank {
+    font-size: 28px;
+  }
+
+  .feature-figure {
+    width: 100%;
+    padding: 56px 0 32px;
+  }
+
+  .best-list li {
+    grid-template-columns: 24px 64px 1fr 72px;
+    gap: 10px;
+  }
+
+  .best-list img {
+    width: 64px;
+  }
+
+  .best-name .desc {
+    display: none;
+  }
+
+  .best-list .price {
+    font-size: 16px;
+  }
+
+  .ask {
+    padding: 160px 0 200px;
+  }
+
+  .ask h2 {
+    font-size: 32px;
+  }
+
+  .ask-desc {
+    font-size: 15px;
+  }
+
+  .footer {
+    display: block;
+    padding: 28px 20px;
+  }
+
+  .footer p {
+    margin-top: 6px;
+  }
+
+  .footer p + p {
+    margin-left: 0;
+  }
+
+  .modal-box {
+    padding: 44px 24px 24px;
+  }
+
+  .modal-name {
+    font-size: 28px;
+  }
+}
