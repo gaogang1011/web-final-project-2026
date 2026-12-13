@@ -34,3 +34,14 @@ menuBtn.addEventListener('click', toggleMenu);
 gnbLinks.forEach(function (link) {
   link.addEventListener('click', closeMenu);
 });
+
+const modal = document.querySelector('.modal');
+const modalBg = document.querySelector('.modal-bg');
+const closeBtn = document.querySelector('.modal .close');
+
+function closeModal() {
+  modal.classList.remove('open');
+}
+
+closeBtn.addEventListener('click', closeModal);
+modalBg.addEventListener('click', closeModal);
