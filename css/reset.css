@@ -4,7 +4,8 @@
   box-sizing: border-box;
 }
 
-ul {
+ul,
+ol {
   list-style: none;
 }
 
@@ -15,4 +16,9 @@ a {
 
 button {
   font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
 }
