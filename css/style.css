@@ -14,6 +14,7 @@
   --white: #FFFFFF;
   --white-soft: rgba(255, 255, 255, 0.8);
   --white-line: rgba(255, 255, 255, 0.35);
+  --hero-dim: transparent;
 }
 
 body.dark-mode {
@@ -27,6 +28,7 @@ body.dark-mode {
   --footer: #07090C;
   --error: #FF8A80;
   --dim: rgba(0, 0, 0, 0.75);
+  --hero-dim: rgba(5, 12, 35, 0.45);
 }
 
 body {
@@ -179,11 +181,11 @@ h2 {
   color: var(--white-soft);
 }
 
-body.dark-mode .hero::after {
+.hero::after {
   content: '';
   position: absolute;
   inset: 0;
-  background-color: rgba(5, 12, 35, 0.45);
+  background-color: var(--hero-dim);
 }
 
 body.dark-mode .list-photo img,
