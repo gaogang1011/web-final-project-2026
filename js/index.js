@@ -1,6 +1,6 @@
 const swiper = new Swiper('.new-swiper', {
   loop: true,
-  pagination: { el: '.swiper-pagination' },
+  pagination: { el: '.swiper-pagination', clickable: true },
 });
 
 const modalName = document.querySelector('.modal-name');
