@@ -148,6 +148,8 @@ body {
 | `.check-list li` | `gap` | `18px` | 변경 없음 | `14px` |
 | `.check-list li` | `padding` | `28px 0` | 변경 없음 | `20px 0` |
 | `.check` | `width`, `height` | `24px` | 변경 없음 | `22px` |
+| `.check::after` | `left` | `6px` | 변경 없음 | `5px` |
+| `.check::after` | `width`, `height` | `7px`, `12px` | 변경 없음 | `6px`, `11px` |
 | `.item-text h3` | `font-size` | `20px` | 변경 없음 | `18px` |
 | `.item-text p` | `font-size` | `15px` | 변경 없음 | `14px` |
 | `.tags` | `display` | 표시 | 변경 없음 | `none` |
@@ -199,6 +201,12 @@ body {
   height: 22px;
 }
 
+.check::after {
+  left: 5px;
+  width: 6px;
+  height: 11px;
+}
+
 .item-text h3 {
   font-size: 18px;
 }
@@ -208,4 +216,4 @@ body {
 }
 ```
 
-`grid-template-columns`를 `1fr`로 바꾸어 1열 격자로 전환한다. 항목은 위에서 아래로 한 줄씩 쌓이며, 열이 하나이므로 `gap`은 `0`으로 지정한다. 좌우 여백은 24px로 줄이고, 항목 내부 간격과 위아래 여백, 체크 표시 크기, 글자 크기도 화면 크기에 맞게 줄인다. 이 너비에서는 사진의 높이가 약 200px로 작아져 이름표가 장비를 가리므로, `.tags`에 `display: none`을 지정하여 이름표를 숨기고 아래 목록만 보여 준다.
+`grid-template-columns`를 `1fr`로 바꾸어 1열 격자로 전환한다. 항목은 위에서 아래로 한 줄씩 쌓이며, 열이 하나이므로 `gap`은 `0`으로 지정한다. 좌우 여백은 24px로 줄이고, 항목 내부 간격과 위아래 여백, 체크 표시 크기, 글자 크기도 화면 크기에 맞게 줄인다. 체크 표시가 작아진 만큼 그 안의 체크 모양(`.check::after`)도 위치와 크기를 함께 줄인다. 사진의 높이는 767px에서 약 430px, 휴대폰(375px)에서 약 210px까지 작아져 이름표가 장비를 가리므로, `.tags`에 `display: none`을 지정하여 이름표를 숨기고 아래 목록만 보여 준다.
